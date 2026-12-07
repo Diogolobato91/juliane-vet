@@ -2,7 +2,10 @@ node_modules
 dist
 .DS_Store
 *.log
-
-
+.env.local
 .vercel
-.env*
+.agents/
+AGENTS.md
+referencia/
+Identidade_visual/
+juliane-veterinaria-netlify.zip
