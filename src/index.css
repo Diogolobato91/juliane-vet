@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+  
+  body {
+    background-color: #faf9f6;
+    color: #2b2f30;
+    overflow-x: hidden;
+  }
+
+  /* Custom subtle scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f1f3e7;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #b7c1c2;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #7b2cbf;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .glass-card {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  
+  .glass-nav {
+    background: rgba(250, 249, 246, 0.92);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+
+  .brand-gradient-text {
+    background: linear-gradient(135deg, #7b2cbf 0%, #9d4edd 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .brand-gradient-btn {
+    background: linear-gradient(135deg, #7b2cbf 0%, #641b9e 100%);
+  }
+
+  .brand-gradient-btn:hover {
+    background: linear-gradient(135deg, #8a34d3 0%, #7b2cbf 100%);
+  }
+
+  /* Infinite marquee pause on hover */
+  .marquee-track:hover {
+    animation-play-state: paused;
+  }
+}
+
