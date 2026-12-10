@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUpRight, MessageCircle, Heart, Shield } from 'lucide-react';
+import { ArrowUpRight, MessageCircle } from 'lucide-react';
 import { PHONE_NUMBER_DISPLAY, getWhatsAppLink } from '../data/siteData';
 
 export default function Footer() {
@@ -42,9 +42,6 @@ export default function Footer() {
             <ul className="space-y-2 text-sm text-purple-100">
               <li>
                 <a href="#servicos" className="hover:text-white transition-colors">Serviços Clínicos</a>
-              </li>
-              <li>
-                <a href="#vacinacao" className="hover:text-white transition-colors">Protocolo Vacinal</a>
               </li>
               <li>
                 <a href="#como-funciona" className="hover:text-white transition-colors">Como Funciona</a>
